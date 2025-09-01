@@ -1,0 +1,1 @@
+# SearchSmartly-Pol-Importer
